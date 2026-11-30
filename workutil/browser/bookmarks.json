@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-11-27T10:15:39.109Z",
+  "updatedAt": "2026-11-30T00:57:27.745Z",
   "bookmarks": [
     {
       "id": "bookmark-1790232499204-237408089c4b48",
@@ -370,6 +370,15 @@
       "updatedAt": "2026-11-23T03:52:55.705Z",
       "folder": "",
       "order": 31
+    },
+    {
+      "id": "bookmark-1796000240583-1f0e29c073e578",
+      "title": "充值卡",
+      "url": "https://shop.pockyt.io/brands/all",
+      "createdAt": "2026-11-30T00:57:20.583Z",
+      "updatedAt": "2026-11-30T00:57:20.583Z",
+      "folder": "",
+      "order": 38
     }
   ],
   "folders": [
