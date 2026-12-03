@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-03T03:56:15.370Z",
+  "updatedAt": "2026-12-03T07:05:24.490Z",
   "bookmarks": [
     {
       "id": "bookmark-1790232499204-237408089c4b48",
@@ -388,6 +388,15 @@
       "updatedAt": "2026-12-03T03:56:08.603Z",
       "folder": "",
       "order": 39
+    },
+    {
+      "id": "bookmark-1796281517945-f6b2bbe3db53e8",
+      "title": "PUB003",
+      "url": "https://chatgpt.com/g/g-p-6ae04ae087dc8191be2f1903c687f268-bmppubweb/c/6b111499-03f8-83ec-960d-38441b4a290f",
+      "createdAt": "2026-12-03T07:05:17.945Z",
+      "updatedAt": "2026-12-03T07:05:17.945Z",
+      "folder": "",
+      "order": 40
     }
   ],
   "folders": [
