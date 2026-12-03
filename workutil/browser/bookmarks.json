@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-03T01:04:36.358Z",
+  "updatedAt": "2026-12-03T03:56:15.370Z",
   "bookmarks": [
     {
       "id": "bookmark-1790232499204-237408089c4b48",
@@ -379,6 +379,15 @@
       "updatedAt": "2026-11-30T01:14:09.436Z",
       "folder": "",
       "order": 0
+    },
+    {
+      "id": "bookmark-1796270168603-4f5efcb1760708",
+      "title": "Dot",
+      "url": "https://chatgpt.com/dots/c1ecc56b95ab5d455bc8ad21f18897759cc54e98077de54125008405d9f29303~6b10c0c68d4c819f8e367a31009e1b93",
+      "createdAt": "2026-12-03T03:56:08.603Z",
+      "updatedAt": "2026-12-03T03:56:08.603Z",
+      "folder": "",
+      "order": 39
     }
   ],
   "folders": [
