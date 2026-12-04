@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-03T07:05:39.650Z",
+  "updatedAt": "2026-12-04T02:55:11.921Z",
   "bookmarks": [
     {
       "id": "bookmark-1790232499204-237408089c4b48",
@@ -397,6 +397,15 @@
       "updatedAt": "2026-12-03T07:05:32.215Z",
       "folder": "",
       "order": 32
+    },
+    {
+      "id": "bookmark-1796352905518-d36ac0d50db698",
+      "title": "UI设计师098",
+      "url": "https://chatgpt.com/g/g-p-6ae2f80a859081918d4c387b2cee5edf-uishe-ji-shi/c/6b0d2cbe-b244-83ec-9181-93b04397532a",
+      "createdAt": "2026-12-04T02:55:05.518Z",
+      "updatedAt": "2026-12-04T02:55:05.518Z",
+      "folder": "",
+      "order": 41
     }
   ],
   "folders": [
