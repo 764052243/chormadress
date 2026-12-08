@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-08T01:10:24.720Z",
+  "updatedAt": "2026-12-08T02:36:28.109Z",
   "bookmarks": [
     {
       "id": "bookmark-1790232499204-237408089c4b48",
@@ -406,6 +406,15 @@
       "updatedAt": "2026-12-04T02:55:05.518Z",
       "folder": "",
       "order": 41
+    },
+    {
+      "id": "bookmark-1796697381423-2b81474f90a1d",
+      "title": "WorkBuddy测试",
+      "url": "https://www.workbuddy.cn/app/conversation/2130129156658376704",
+      "createdAt": "2026-12-08T02:36:21.423Z",
+      "updatedAt": "2026-12-08T02:36:21.423Z",
+      "folder": "",
+      "order": 42
     }
   ],
   "folders": [
