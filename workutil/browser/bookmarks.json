@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-16T07:19:59.694Z",
+  "updatedAt": "2026-12-16T07:59:39.972Z",
   "bookmarks": [
     {
       "id": "bookmark-1790232499204-237408089c4b48",
@@ -424,6 +424,15 @@
       "updatedAt": "2026-12-16T07:10:36.510Z",
       "folder": "",
       "order": 43
+    },
+    {
+      "id": "bookmark-1797407972769-0466a5932bd3a",
+      "title": "SPEED000",
+      "url": "https://chatgpt.com/g/g-p-6ae06567da3c81919134cd94fd922227-speed/c/6af16fab-d7f4-83ec-9ac9-38c606222628",
+      "createdAt": "2026-12-16T07:59:32.769Z",
+      "updatedAt": "2026-12-16T07:59:32.769Z",
+      "folder": "",
+      "order": 44
     }
   ],
   "folders": [
