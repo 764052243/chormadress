@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-18T09:14:46.957Z",
+  "updatedAt": "2026-12-21T08:31:22.940Z",
   "bookmarks": [
     {
       "id": "bookmark-1790232499204-237408089c4b48",
@@ -433,6 +433,15 @@
       "updatedAt": "2026-12-16T07:59:32.769Z",
       "folder": "",
       "order": 44
+    },
+    {
+      "id": "bookmark-1797841851645-81499639892a2",
+      "title": "本地员工009",
+      "url": "https://www.workbuddy.cn/app/projects?projectId=p_5aa3aa872a8a4ca3b81bbb0021a240c0&collabTaskId=2134902973006065664",
+      "createdAt": "2026-12-21T08:30:51.645Z",
+      "updatedAt": "2026-12-21T08:30:51.645Z",
+      "folder": "",
+      "order": 45
     }
   ],
   "folders": [
