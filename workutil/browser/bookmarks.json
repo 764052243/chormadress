@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-23T08:19:45.103Z",
+  "updatedAt": "2026-12-23T08:47:09.681Z",
   "bookmarks": [
     {
       "id": "bookmark-1790232499204-237408089c4b48",
@@ -442,6 +442,15 @@
       "updatedAt": "2026-12-21T08:30:51.645Z",
       "folder": "",
       "order": 45
+    },
+    {
+      "id": "bookmark-1798015623956-afb6638b5b8518",
+      "title": "UI设计师-业务004",
+      "url": "https://www.workbuddy.cn/app/projects?projectId=p_712d3a1526a644638899a686df203d23&collabTaskId=2135657936737017856",
+      "createdAt": "2026-12-23T08:47:03.956Z",
+      "updatedAt": "2026-12-23T08:47:03.956Z",
+      "folder": "",
+      "order": 46
     }
   ],
   "folders": [
