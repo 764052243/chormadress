@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-24T02:29:46.702Z",
+  "updatedAt": "2026-12-24T02:43:55.559Z",
   "bookmarks": [
     {
       "id": "bookmark-1790232499204-237408089c4b48",
@@ -451,6 +451,15 @@
       "updatedAt": "2026-12-23T08:47:03.956Z",
       "folder": "",
       "order": 46
+    },
+    {
+      "id": "bookmark-1798080228375-df1d1df9f7cb38",
+      "title": "SSOWEB001",
+      "url": "https://www.workbuddy.cn/app/projects?projectId=p_08890eeeed7e4604b69934910577ee88&collabTaskId=2135929413122170880",
+      "createdAt": "2026-12-24T02:43:48.375Z",
+      "updatedAt": "2026-12-24T02:43:48.375Z",
+      "folder": "",
+      "order": 47
     }
   ],
   "folders": [
